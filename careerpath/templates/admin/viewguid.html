@@ -1,0 +1,80 @@
+{#<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">#}
+{#<html xmlns="http://www.w3.org/1999/xhtml">#}
+{#<head>#}
+{#<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />#}
+{#<title>Untitled Document</title>#}
+{#</head><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">#}
+{##}
+{#{% extends 'adminindex.html' %}#}
+{#{% block body %}#}
+{##}
+{#<body align="center">#}
+{#  <center><h2 style="font-family: 'Times New Roman'">view Guid</h2></center>#}
+{#<form id="form1" name="form1" method="post" action="">#}
+{#  <table width="651" border="1"align="center" class="table table-bordered table-hover">#}
+{#    <tr>#}
+{#      <td>rating</td>#}
+{#      <td>name</td>#}
+{#      <td>gender</td>#}
+{#      <td>DOB</td>#}
+{#      <td>phone</td>#}
+{#      <td>email</td>#}
+{#      <td>&nbsp;</td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td><a href="#">viewfeedback</a></td>#}
+{#    </tr>#}
+{#  </table>#}
+{#</form>#}
+{#</body>#}
+{#</html>#}
+{##}
+{#{% endblock %}#}
+{% extends 'adminindex.html' %}
+{% block body %}
+
+<div class="container my-5">
+  <div class="card shadow-lg rounded-4 border-0">
+    <div class="card-header bg-light text-dark text-center rounded-top-4">
+      <h2 class="mb-0" style="font-family: 'Times New Roman';">View Guide</h2>
+    </div>
+    <div class="card-body p-4">
+      <div class="table-responsive">
+        <table class="table table-bordered table-hover align-middle text-center">
+          <thead class="table-light">
+            <tr>
+              <th>Rating</th>
+              <th>Name</th>
+              <th>Gender</th>
+              <th>DOB</th>
+              <th>Phone</th>
+              <th>Email</th>
+              <th>Feedback</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Example row – replace with Django forloop -->
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td><a href="#" class="btn btn-sm btn-outline-primary">View Feedback</a></td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,79 @@
+{#<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">#}
+{#<html xmlns="http://www.w3.org/1999/xhtml">#}
+{#<head>#}
+{#<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />#}
+{#<title>Untitled Document</title>#}
+{#</head>#}
+{##}
+{#<body align="center">#}
+{#  <h2>view company</h2>#}
+{#<form id="form1" name="form1" method="post" action="">#}
+{#  <table width="461" border="1" align="center">#}
+{#    <tr>#}
+{#      <td>name</td>#}
+{#      <td>email</td>#}
+{#      <td>phone</td>#}
+{#      <td>address</td>#}
+{#      <td>rating</td>#}
+{#      <td>&nbsp;</td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td><a href="#">viewfeedback</a></td>#}
+{#    </tr>#}
+{#  </table>#}
+{#</form>#}
+{#</body>#}
+{#</html>#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#  <meta charset="UTF-8">#}
+{#  <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#  <title>View Company</title>#}
+{#  <!-- Bootstrap CSS -->#}
+{#  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">#}
+{#</head>#}
+
+{% extends 'adminindex.html' %}
+{% block body %}
+<body class="bg-light">
+  <div class="container py-5">
+    <h2 class="text-center mb-4">View Company</h2>
+
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover align-middle bg-white shadow-sm">
+        <thead class="table-primary text-center">
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Address</th>
+            <th>Rating</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody class="text-center">
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td><a href="#" class="btn btn-outline-info btn-sm">View Feedback</a></td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+{#</html>#}
+{% endblock %}

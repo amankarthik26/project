@@ -1,0 +1,128 @@
+{#<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">#}
+{#<html xmlns="http://www.w3.org/1999/xhtml">#}
+{#<head>#}
+{#<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />#}
+{#<title>Untitled Document</title>#}
+{#</head>#}
+{##}
+{#<body align="center">#}
+{#  <h2>Add Exam</h2>#}
+{#<form id="form1" name="form1" method="post" action="">#}
+{#  <table width="589" border="1" align="center">#}
+{#    <tr>#}
+{#      <td width="284">name</td>#}
+{#      <td><input type="text" name="name"> </td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>details</td>#}
+{#      <td><textarea rows="2" cols="2" name="details"></textarea> </td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>last date </td>#}
+{#      <td><input type="text" name="lastdate"></td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>link</td>#}
+{#      <td><input type="text" name="link"></td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td colspan="2"><div align="center">#}
+{#        <input type="submit" name="save" id="save" value="Save" />#}
+{#      </div></td>#}
+{#    </tr>#}
+{#  </table>#}
+{#</form>#}
+{#</body>#}
+{#</html>#}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Exam</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      width: 400px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    input[type="text"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 10px;
+      margin-top: 20px;
+      background-color: #28a745;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Add Exam</h2>
+    <form method="post" action="/myapp/add_exam_post/">
+
+        {% csrf_token %}
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="details">Details</label>
+      <textarea id="details" name="details" rows="4" required></textarea>
+
+      <label for="lastdate">Last Date</label>
+      <input type="text" id="lastdate" name="lastdate" placeholder="YYYY-MM-DD" required>
+
+      <label for="link">Link</label>
+      <input type="text" id="link" name="link" required>
+
+      <button type="submit" class="submit-btn">Save</button>
+    </form>
+  </div>
+
+</body>
+</html>

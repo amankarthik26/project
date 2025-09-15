@@ -1,0 +1,80 @@
+{#<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">#}
+{#<html xmlns="http://www.w3.org/1999/xhtml">#}
+{#<head>#}
+{#<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />#}
+{#<title>Untitled Document</title>#}
+{#</head>#}
+
+{#{% extends 'adminindex.html' %}#}
+{#{% block body %}#}
+{##}
+{#<body align="center">#}
+{#  <center><h2 style="font-family: 'Times New Roman'">view users</h2></center>#}
+{#<form id="form1" name="form1" method="post" action="">#}
+{#  <table width="535" border="1" align="center" class="table-hover table table-bordered">#}
+{#    <tr>#}
+{#      <td width="46">name </td>#}
+{#      <td width="44">email</td>#}
+{#      <td width="41">DOB</td>#}
+{#      <td width="67">gender</td>#}
+{#      <td width="57">phone</td>#}
+{#      <td width="87">address</td>#}
+{#      <td width="147">resume</td>#}
+{#    </tr>#}
+{#    <tr>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td>&nbsp;</td>#}
+{#      <td><a href="#">link</a></td>#}
+{#    </tr>#}
+{#  </table>#}
+{#</form>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+{% extends 'adminindex.html' %}
+{% block body %}
+
+<div class="container my-5">
+  <div class="card shadow-lg rounded-4 border-0">
+    <div class="card-header bg-light text-black text-center rounded-top-4">
+      <h2 class="mb-0" style="font-family: 'Times New Roman';">View Users</h2>
+    </div>
+    <div class="card-body p-4">
+      <div class="table-responsive">
+        <table class="table table-hover table-bordered align-middle text-center">
+          <thead class="table-light">
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>DOB</th>
+              <th>Gender</th>
+              <th>Phone</th>
+              <th>Address</th>
+              <th>Resume</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td><a href="#" class="btn btn-sm btn-outline-primary">View</a></td>
+            </tr>
+
+            <!-- Example rows – replace with Django forloop -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
